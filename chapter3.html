@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chapter 3 - Work Experience</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <a href="index.html" class="logo-holder">
+        <div class="logo">M</div>
+        <div>My Portfolio</div>
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contents.html">Contents</a></li>
+            <li><a href="chapter1.html">Chapter I</a></li>
+            <li><a href="chapter2.html">Chapter II</a></li>
+            <li><a href="chapter3.html" class="active">Chapter III</a></li>
+            <li><a href="chapter4.html">Chapter IV</a></li>
+            <li><a href="appendices.html">Appendices</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<!-- CHAPTER PAGE -->
+<section class="chapter-page">
+    <div class="chapter-container">
+
+        <!-- TITLE -->
+        <h1 class="page-title">Work Experience</h1>
+
+        <!-- =========================
+             WEEKLY REPORT
+        ========================= -->
+        <div class="glass-box">
+            <h2>Weekly Accomplishment Report</h2>
+
+            <!-- FILTER -->
+            <div class="filter-box">
+                <label>Select Week:</label>
+                <select id="weekFilter" onchange="filterWeek()">
+
+                    <option value="week1">Week 1</option>
+                    <option value="week2">Week 2</option>
+                    <option value="week3">Week 3</option>
+                    <option value="week4">Week 4</option>
+                    <option value="week5">Week 5</option>
+                    <option value="week6">Week 6</option>
+                    <option value="week7">Week 7</option>
+                    <option value="week8">Week 8</option>
+                    <option value="week9">Week 9</option>
+                    <option value="week10">Week 10</option>
+                    <option value="week11">Week 11</option>
+                    <option value="week12">Week 12</option>
+                    <option value="week13">Week 13</option>
+                    <option value="week14">Week 14</option>
+                </select>
+            </div>
+
+            <!-- TABLE -->
+            <table class="report-table">
+                <thead>
+                    <tr>
+                        <th>Week</th>
+                        <th>Date</th>
+                        <th>Task Description</th>
+                        <th>No. of hours Completed</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+
+<tr data-week="week1"><td>Week 1</td><td>January 27, 2026</td><td>1. Encoded list of students enrolled in NSTP course.<br>2. Filed documents.</td><td>4 hrs</td></tr>
+<tr data-week="week1"><td>Week 1</td><td>January 28, 2026</td><td>1. General cleaning of NSTP-CWTS office.<br>2. Encoded names of students for return documents.</td><td>8 hrs</td></tr>
+<tr data-week="week1"><td>Week 1</td><td>January 29, 2026</td><td>1. Organized documents according to their category.</td><td>4 hrs</td></tr>
+<tr data-week="week1"><td>Week 1</td><td>January 30, 2026</td><td>1. Encoded list of students and their information in MS Excel.</td><td>8 hrs</td></tr>
+
+<tr data-week="week2"><td>Week 2</td><td>February 2, 2026</td><td>1. Helped in filing documents.<br>2. Arranged office supplies and materials.</td><td>8 hrs</td></tr>
+<tr data-week="week2"><td>Week 2</td><td>February 3, 2026</td><td>1. Assisted in preparing outreach/activity materials.</td><td>8 hrs</td></tr>
+<tr data-week="week2"><td>Week 2</td><td>February 4, 2026</td><td>1. Organized student lists for CWTS activities.<br>2. Labeled documents for easy identification.</td><td>8 hrs</td></tr>
+<tr data-week="week2"><td>Week 2</td><td>February 6, 2026</td><td>1. Printed and photocopied NSTP-related documents.<br>2. Updated and verified student records.</td><td>8 hrs</td></tr>
+
+<tr data-week="week3"><td>Week 3</td><td>February 9, 2026</td><td>1. Printed and photocopied NSTP-related documents.<br>2. Checked documents for completeness and accuracy.</td><td>8 hrs</td></tr>
+<tr data-week="week3"><td>Week 3</td><td>February 10, 2026</td><td>1. Filed incoming and outgoing documents.<br>2. Organized documents by batch, section, or category.</td><td>4 hrs</td></tr>
+<tr data-week="week3"><td>Week 3</td><td>February 11, 2026</td><td>1. Assisted supervisor and teacher with daily office tasks.<br>2. Helped prepare materials for meetings or activities.</td><td>8 hrs</td></tr>
+<tr data-week="week3"><td>Week 3</td><td>February 12, 2026</td><td>1. Encoded reports using MS Word/Excel.<br>2. Edited and formatted documents.</td><td>8 hrs</td></tr>
+<tr data-week="week3"><td>Week 3</td><td>February 13, 2026</td><td>1. Answered basic inquiries from students.<br>2. Assisted in compiling reports.</td><td>8 hrs</td></tr>
+
+<tr data-week="week4"><td>Week 4</td><td>February 16, 2026</td><td>1. Printed and photocopied NSTP-related documents.<br>2. Sorted and arranged files in folders/cabinets.</td><td>8 hrs</td></tr>
+<tr data-week="week4"><td>Week 4</td><td>February 18, 2026</td><td>1. Stapled and compiled documents for filing.<br>2. Checked and arranged returned documents from students.</td><td>8 hrs</td></tr>
+<tr data-week="week4"><td>Week 4</td><td>February 19, 2026</td><td>1. Received and recorded submitted documents.<br>2. Delivered documents to other offices/departments.</td><td>8 hrs</td></tr>
+<tr data-week="week4"><td>Week 4</td><td>February 20, 2026</td><td>1. Refilled paper and arranged printing materials.<br>2. Organized lists for outreach participants.</td><td>8 hrs</td></tr>
+
+<tr data-week="week5"><td>Week 5</td><td>February 23, 2026</td><td>1. Formatted documents for printing.<br>2. Answered basic inquiries from students.</td><td>8 hrs</td></tr>
+<tr data-week="week5"><td>Week 5</td><td>February 24, 2026</td><td>1. Checked documents for completeness and accuracy.<br>2. Filed incoming and outgoing documents.</td><td>8 hrs</td></tr>
+<tr data-week="week5"><td>Week 5</td><td>February 26, 2026</td><td>1. Encoded student information into MS Excel.<br>2. Printed and photocopied NSTP-related documents.</td><td>8 hrs</td></tr>
+<tr data-week="week5"><td>Week 5</td><td>February 27, 2026</td><td>1. Assisted in compiling reports.<br>2. Assisted faculty member with their concern.</td><td>8 hrs</td></tr>
+
+<tr data-week="week6"><td>Week 6</td><td>March 2, 2026</td><td>1. Assisted in compiling documents for QMS requirements.</td><td>8 hrs</td></tr>
+<tr data-week="week6"><td>Week 6</td><td>March 3, 2026</td><td>1. Sorted and compiled NSTP records.<br>2. Encoded activities done by supervisor.</td><td>8 hrs</td></tr>
+<tr data-week="week6"><td>Week 6</td><td>March 4, 2026</td><td>1. Organized QMS documents.<br>2. Filed incoming and outgoing documents.</td><td>8 hrs</td></tr>
+<tr data-week="week6"><td>Week 6</td><td>March 5, 2026</td><td>1. Updated student records.<br>2. Printed documents.<br>3. Sorted files.</td><td>8 hrs</td></tr>
+<tr data-week="week6"><td>Week 6</td><td>March 6, 2026</td><td>1. Assisted in compiling reports.</td><td>8 hrs</td></tr>
+
+<tr data-week="week7"><td>Week 7</td><td>March 9, 2026</td><td>1. Encoded reports.<br>2. Compiled documents.<br>3. Archived files.</td><td>8 hrs</td></tr>
+<tr data-week="week7"><td>Week 7</td><td>March 10, 2026</td><td>1. Coordinated with supervisor.<br>2. Delivered documents.<br>3. Distributed forms.</td><td>8 hrs</td></tr>
+<tr data-week="week7"><td>Week 7</td><td>March 11, 2026</td><td>1. Recorded daily tasks.<br>2. Cleaned workspace.<br>3. Formatted documents.</td><td>10 hrs</td></tr>
+<tr data-week="week7"><td>Week 7</td><td>March 12, 2026</td><td>1. Prepared documentation materials.<br>2. Assisted in CWTS activities.</td><td>10 hrs</td></tr>
+
+<tr data-week="week8"><td>Week 8</td><td>March 16, 2026</td><td>1. Filed documents.<br>2. Assisted faculty.<br>3. Answered inquiries.</td><td>10 hrs</td></tr>
+<tr data-week="week8"><td>Week 8</td><td>March 17, 2026</td><td>1. Encoded reports.<br>2. Edited documents.</td><td>10 hrs</td></tr>
+<tr data-week="week8"><td>Week 8</td><td>March 18, 2026</td><td>1. Arranged supplies.<br>2. Setup workspace.</td><td>10 hrs</td></tr>
+<tr data-week="week8"><td>Week 8</td><td>March 19, 2026</td><td>1. Prepared outreach materials.<br>2. Compiled documents.</td><td>10 hrs</td></tr>
+
+<tr data-week="week9"><td>Week 9</td><td>March 23, 2026</td><td>1. Organized QMS documents.<br>2. Filed documents.</td><td>10 hrs</td></tr>
+<tr data-week="week9"><td>Week 9</td><td>March 24, 2026</td><td>1. Coordinated with supervisor.<br>2. Delivered documents.</td><td>10 hrs</td></tr>
+<tr data-week="week9"><td>Week 9</td><td>March 25, 2026</td><td>1. Organized outreach lists.<br>2. Edited documents.</td><td>10 hrs</td></tr>
+<tr data-week="week9"><td>Week 9</td><td>March 27, 2026</td><td>1. Encoded student data.<br>2. Printed documents.</td><td>10 hrs</td></tr>
+
+<tr data-week="week10"><td>Week 10</td><td>March 30, 2026</td><td>1. Assisted faculty.<br>2. Helped with office work.</td><td>10 hrs</td></tr>
+<tr data-week="week10"><td>Week 10</td><td>March 31, 2026</td><td>1. Assisted faculty.<br>2. Helped with office work.</td><td>10 hrs</td></tr>
+
+<tr data-week="week11"><td>Week 11</td><td>April 6, 2026</td><td>1. Organized QMS documents.<br>2. Filed documents.</td><td>10 hrs</td></tr>
+<tr data-week="week11"><td>Week 11</td><td>April 7, 2026</td><td>1. Coordinated with supervisor.<br>2. Delivered documents.</td><td>10 hrs</td></tr>
+<tr data-week="week11"><td>Week 11</td><td>April 8, 2026</td><td>1. Organized outreach lists.<br>2. Edited documents.</td><td>10 hrs</td></tr>
+<tr data-week="week11"><td>Week 11</td><td>April 9, 2026</td><td>1. Encoded student data.<br>2. Printed documents.</td><td>10 hrs</td></tr>
+
+<tr data-week="week12"><td>Week 12</td><td>April 13, 2026</td><td>1. Delivered documents.<br>2. Organized QMS records.</td><td>10 hrs</td></tr>
+<tr data-week="week12"><td>Week 12</td><td>April 15, 2026</td><td>1. Assisted faculty.<br>2. Helped with office work.</td><td>10 hrs</td></tr>
+<tr data-week="week12"><td>Week 12</td><td>April 16, 2026</td><td>1. Encoded student data.<br>2. Printed documents.</td><td>10 hrs</td></tr>
+<tr data-week="week12"><td>Week 12</td><td>April 17, 2026</td><td>1. Compiled documents.<br>2. Printed files.</td><td>10 hrs</td></tr>
+
+<tr data-week="week13"><td>Week 13</td><td>April 20, 2026</td><td>1. Delivered documents.<br>2. Checked documents.</td><td>10 hrs</td></tr>
+<tr data-week="week13"><td>Week 13</td><td>April 23, 2026</td><td>1. Compiled documents.<br>2. Printed files.</td><td>10 hrs</td></tr>
+
+<tr data-week="week14"><td>Week 14</td><td>April 27, 2026</td><td>1. Helped faculty with school works.<br>2. Delivered documents.</td><td>10 hrs</td></tr>
+<tr data-week="week14"><td>Week 14</td><td>April 28, 2026</td><td>1. Helped faculty with school works.<br>2. Delivered documents.</td><td>10 hrs</td></tr>
+<tr data-week="week14"><td>Week 14</td><td>April 29, 2026</td><td>1. Printed and photocopied NSTP documents.</td><td>10 hrs</td></tr>
+<tr data-week="week14"><td>Week 14</td><td>April 30, 2026</td><td>1. Stapled exams for Purposive Communication.<br>2. Printed NSTP documents.</td><td>10 hrs</td></tr>
+
+                </tbody>
+            </table>
+        </div>
+
+        <!-- =========================
+             DTR
+        ========================= -->
+        <div class="glass-box">
+    <h2>📊 DTR Summary Report</h2>
+
+    <div class="summary-container">
+
+        <div class="summary-card">
+            <h3>📅 Jan 27 – Feb 27</h3>
+            <p class="hours">165 Hours</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>📅 Mar 2 – Mar 31</h3>
+            <p class="hours">190 Hours</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>📅 Apr 6 – Apr 30</h3>
+            <p class="hours">140 Hours</p>
+        </div>
+
+    </div>
+
+    <div class="total-box">
+        <h3>⏱ Total Hours</h3>
+        <p>495 Hours</p>
+    </div>
+
+    <div class="total-box">
+        <h3>📆 Total Working Days</h3>
+        <p>53.5 Days</p>
+    </div>
+
+</div>
+
+        <!-- =========================
+             PROGRESS REPORT
+        ========================= -->
+        <div class="glass-box">
+    <h2>📈 Internship Progress Report</h2>
+
+    <!-- REPORT 1 -->
+    <div class="progress-report">
+
+        <h3>📅 January 27 – February 27, 2026</h3>
+
+        <p><strong>Name:</strong> SAULONG, MARY JOY A.</p>
+        <p><strong>Internship Site:</strong> NSTP Office - San Jose Campus</p>
+        <p><strong>Hours Completed:</strong> 165</p>
+
+        <p><strong>Covered Dates:</strong> January 27 to February 27, 2026</p>
+
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Objectives</th>
+                    <th>Work Status</th>
+                    <th>Problems Met</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Encode list of students’ data enrolled in NSTP in MS Excel.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>File and organize documents in NSTP according to category.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Assist students with concerns in NSTP office.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Assist teachers with document preparation.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Run errands.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <!-- REPORT 2 -->
+    <div class="progress-report">
+
+        <h3>📅 March 2 – March 31, 2026</h3>
+
+        <p><strong>Name:</strong> SAULONG, MARY JOY A.</p>
+        <p><strong>Internship Site:</strong> NSTP Office - San Jose Campus</p>
+        <p><strong>Hours Completed:</strong> 190</p>
+
+        <p><strong>Covered Dates:</strong> March 2 to March 31, 2026</p>
+
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Objectives</th>
+                    <th>Work Status</th>
+                    <th>Problems Met</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Encode midterm exam (Purposive Communication) in MS Excel for automated examination.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Support in preparing reports, forms, and office documents.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Improve time management by completing tasks within deadlines.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Organize records for reporting and monitoring purposes.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Run errands.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+    <!-- REPORT 3 -->
+    <div class="progress-report">
+
+        <h3>📅 April 6 – April 30, 2026</h3>
+
+        <p><strong>Name:</strong> SAULONG, MARY JOY A.</p>
+        <p><strong>Internship Site:</strong> NSTP Office - San Jose Campus</p>
+        <p><strong>Hours Completed:</strong> 140</p>
+
+        <p><strong>Covered Dates:</strong> April 6 to April 30, 2026</p>
+
+        <table class="report-table">
+            <thead>
+                <tr>
+                    <th>Objectives</th>
+                    <th>Work Status</th>
+                    <th>Problems Met</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ensure completeness and accuracy of encoded/recorded information.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Support in preparing reports, forms, and office documents.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Improve time management by completing tasks within deadlines.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Organize records for reporting and monitoring purposes.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+                <tr>
+                    <td>Run errands.</td>
+                    <td>ACCOMPLISHED</td>
+                    <td>NONE</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+        <!-- =========================
+             ANALYSIS REPORT
+        ========================= -->
+        <div class="glass-box">
+    <h2>📊 Internship Analysis Report</h2>
+
+    <p><strong>Name:</strong> Mary Joy A. Saulong</p>
+    <p><strong>Internship Site:</strong> NSTP-CWTS Office – San Jose Campus</p>
+    <p><strong>Date:</strong> April 29, 2026</p>
+
+    <hr>
+
+    <!-- 1 -->
+    <div class="analysis-section">
+        <h3>1. Setting</h3>
+
+        <p>
+            The NSTP-CWTS Office provided a structured and organized working environment where tasks were clearly assigned and supervised. The workspace was conducive to learning, and the teachers were approachable, making it easier to ask questions and complete assigned duties efficiently.
+        </p>
+
+        <p>
+            However, the setting was limited by occasional lack of resources such as office supplies and limited workspace during busy days, which sometimes caused delays in completing tasks.
+        </p>
+
+        <p>
+            The organization is a service-oriented unit focused on student development and community engagement. It plays an important role in organizing student activities and maintaining records related to NSTP programs.
+        </p>
+    </div>
+
+    <!-- 2 -->
+    <div class="analysis-section">
+        <h3>2. Site Supervisor</h3>
+
+        <p>
+            The greatest contribution of the site supervisor was providing guidance, clear instructions, and feedback that helped improve my performance and understanding of responsibilities.
+        </p>
+
+        <p>
+            The level of supervision was balanced, allowing independent work while still providing guidance when necessary.
+        </p>
+
+        <p>
+            However, more detailed explanations and frequent feedback would have further improved task execution and learning.
+        </p>
+    </div>
+
+    <!-- 3 -->
+    <div class="analysis-section">
+        <h3>3. Environmental Conditions / Events</h3>
+
+        <p>
+            Busy periods during student transactions greatly influenced my internship experience, helping me develop time management, patience, and communication skills.
+        </p>
+
+        <p>
+            Issues such as occasional miscommunication among supervisor and co-interns and uneven workload distribution sometimes caused delays and inefficiencies in task coordination.
+        </p>
+
+        <p>
+            The diversity of co-workers and target audiences provided an opportunity to improve interpersonal skills and adapt to different personalities and communication styles.
+        </p>
+    </div>
+
+    <!-- 4 -->
+    <div class="analysis-section">
+        <h3>4. Self-Assessment</h3>
+
+        <p>
+            The most important thing I learned is how to manage tasks efficiently in an office environment while maintaining professionalism and accuracy.
+        </p>
+
+        <p>
+            I contributed by assisting in encoding data, filing documents, organizing records, and supporting daily office operations.
+        </p>
+
+        <p>
+            I still need more experience in administrative coordination, data management systems, and handling more complex office responsibilities.
+        </p>
+
+        <p>
+            If I were to repeat this experience, I would ask more questions, learn additional tasks beyond those assigned, improve attention to detail, and actively seek feedback.
+        </p>
+    </div>
+
+    <!-- 5 -->
+    <div class="analysis-section">
+        <h3>5. General</h3>
+
+        <p>
+            The internship experience can be strengthened by providing more structured training, clearer task orientation, and more opportunities for interns to handle responsibilities.
+        </p>
+
+        <p>
+            Future interns should be proactive, responsible, and willing to learn. They should manage time well, communicate effectively, and show initiative inside the office by actively contributing even without being told.
+        </p>
+    </div>
+
+</div>
+
+        <!-- BACK BUTTON -->
+        <div class="back-btn">
+            <a href="contents.html">⬅ Back to Contents</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

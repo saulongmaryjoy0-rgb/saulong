@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appendices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+<header>
+    <a href="index.html" class="logo-holder">
+        <div class="logo">M</div>
+        <div>My Portfolio</div>
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contents.html">Contents</a></li>
+            <li><a href="chapter1.html">Chapter I</a></li>
+            <li><a href="chapter2.html">Chapter II</a></li>
+            <li><a href="chapter3.html">Chapter III</a></li>
+            <li><a href="chapter4.html">Chapter IV</a></li>
+            <li><a href="appendices.html" class="active">Appendices</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="chapter-page">
+    <div class="chapter-container">
+
+        <h1 class="page-title">Appendices</h1>
+
+        <div class="appendix-grid">
+
+    <!-- 1 -->
+    <div class="appendix-card">
+        <h4>Appendix A</h4>
+        <h3>Evaluation Form</h3>
+        <button onclick="openModal(['images/evalform.jpg'])">View Document</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="appendix-card">
+        <h4>Appendix B</h4>
+        <h3>Endorsement Letter</h3>
+        <button onclick="openModal(['images/endorsement.jpg'])">View Document</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="appendix-card">
+        <h4>Appendix C</h4>
+        <h3>Registration Form</h3>
+        <button onclick="openModal(['images/regform.jpg'])">View Document</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="appendix-card">
+        <h4>Appendix D</h4>
+        <h3>Parent's Consent</h3>
+        <button onclick="openModal(['images/consent.jpg'])">View Document</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="appendix-card">
+        <h4>Appendix E</h4>
+        <h3>Validated ID</h3>
+        <button onclick="openModal(['images/id.png'])">View Document</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="appendix-card">
+        <h4>Appendix F</h4>
+        <h3>Medical Certificate</h3>
+        <button onclick="openModal(['images/medical1.png', 'images/medical2.jpg'])">View Document</button>
+    </div>
+
+    <!-- 7 -->
+    <div class="appendix-card">
+        <h4>Appendix G</h4>
+        <h3>DTR</h3>
+        <button onclick="openModal(['images/dtr1.jpg','images/dtr2.jpg','images/dtr3.jpg'])">View Document</button>
+    </div>
+
+    <!-- 8 -->
+    <div class="appendix-card">
+        <h4>Appendix H</h4>
+        <h3>Certificate of Clearance</h3>
+        <button onclick="openModal(['images/clearance.jpg'])">View Document</button>
+    </div>
+
+    <!-- 9 -->
+    <div class="appendix-card">
+        <h4>Appendix I</h4>
+        <h3>Certificate of Completion</h3>
+        <button onclick="openModal(['images/completion.jpg'])">View Document</button>
+    </div>
+
+    <!-- 10 -->
+    <div class="appendix-card">
+        <h4>Appendix J</h4>
+        <h3>Application Letter</h3>
+        <button onclick="openModal(['images/application.jpg'])">View Document</button>
+    </div>
+
+    <!-- 11 -->
+    <div class="appendix-card">
+        <h4>Appendix K</h4>
+        <h3>Curriculum Vitae</h3>
+        <button onclick="openModal(['images/cv.jpg'])">View Document</button>
+    </div>
+
+</div>
+
+    </div>
+</section>
+
+<!-- DOCUMENTATION SECTION -->
+<!-- DOCUMENTATION SECTION -->
+<section class="chapter-page documentation-section">
+    <div class="chapter-container">
+
+        <h1 class="page-title">Documentation</h1>
+        <p class="page-subtitle">Pre-Service Seminar & OJT Activities</p>
+
+        <div class="doc-gallery">
+
+            <!-- Pre-Service Seminar -->
+            <div class="doc-card">
+                <h3>Pre-Service Seminar Certificate</h3>
+                <div class="doc-images">
+                    <img src="images/pre-service.jpg" alt="Seminar 1">
+
+                </div>
+                <h3>Pre-Service Seminar Pictures</h3>
+                <div class="doc-images">
+                    <img src="images/picture1.jpg" alt="Seminar 1">
+                </div>
+                <div class="doc-images">
+                    <img src="images/picture3.jpg" alt="Seminar 1">
+                </div>
+                <div class="doc-images">
+                    <img src="images/picture4.jpg" alt="Seminar 1">
+                </div>
+            </div>
+
+            <!-- OJT -->
+            <div class="doc-card">
+                <h3>On-the-Job Training (OJT)</h3>
+                <div class="doc-images">
+                    <img src="images/image1.jpg" alt="OJT 1">
+                    <img src="images/image2.jpg" alt="OJT 2">
+                    <img src="images/image3.jpg" alt="OJT 3">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<div id="docModal" class="modal">
+
+    <div class="modal-wrapper">
+
+        <!-- 🔥 DOCUMENT BOX -->
+        <div class="doc-box">
+
+            <img id="modalImage" class="modal-content">
+
+            <!-- CONTROLS -->
+            <div class="viewer-controls">
+                <span id="pageIndicator">1 / 1</span>
+
+                <button onclick="prevImage()">❮</button>
+                <button onclick="nextImage()">❯</button>
+            </div>
+
+            <!-- CLOSE BUTTON -->
+            <button class="close-btn" onclick="closeModal()">Close</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="scripts.js"></script>
+
+</body>
+</html>
